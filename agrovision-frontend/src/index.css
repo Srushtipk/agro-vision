@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-green-600 text-white rounded-xl hover:bg-green-700 transition duration-300;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 border border-slate-300 rounded-xl hover:bg-slate-100 transition duration-300;
+  }
+
+  .glass-card {
+    @apply bg-white/60 backdrop-blur-xl shadow-lg rounded-2xl p-6;
+  }
+
+  .section-padding {
+    @apply py-20 px-6;
+  }
+
+  .container-custom {
+    @apply max-w-6xl mx-auto;
+  }
+
+  .heading {
+    @apply font-bold tracking-tight;
+  }
+
+  .body-text {
+    @apply text-slate-600 leading-relaxed;
+  }
+}
