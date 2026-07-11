@@ -682,9 +682,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-## 👥 Authors
 
-- **Syed Musadiq** - *Lead Developer* - [GitHub](https://github.com/SyedMusadiq07)
 
 ---
 
@@ -697,11 +695,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-## 📞 Support
-
-For issues, questions, or suggestions:
-- **Open an Issue**: [GitHub Issues](https://github.com/SyedMusadiq07/AGRO-VISION/issues)
-- **Email**: syedmusadiq07@example.com
 
 ---
 
