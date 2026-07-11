@@ -744,7 +744,7 @@ For issues, questions, or suggestions:
 
 **🌾 Empowering Farmers with AI-Driven Agricultural Intelligence**
 
-Made with ❤️ by [Syed Musadiq](https://github.com/SyedMusadiq07)
+
 
 ⭐ Star this repo if you find it helpful!
 
